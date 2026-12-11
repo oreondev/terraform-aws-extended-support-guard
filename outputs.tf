@@ -32,3 +32,8 @@ output "as_of" {
   description = "The date the findings were evaluated for."
   value       = local.today
 }
+
+output "data_sources" {
+  description = "Where the embedded support dates come from."
+  value       = local.data_sources
+}

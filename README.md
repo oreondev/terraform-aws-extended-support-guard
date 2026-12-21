@@ -26,6 +26,11 @@ and the `findings` output, per resource:
 | `monthly_extra_usd_y12`, `monthly_extra_usd_y3` | `344.56`, `686.2` |
 | `auto_upgrades_at_standard` | `true` when an EKS cluster's upgrade policy is `STANDARD`: AWS upgrades it instead of billing |
 
+## Registries
+
+- Terraform Registry: [oreondev/extended-support-guard/aws](https://registry.terraform.io/modules/oreondev/extended-support-guard/aws)
+- OpenTofu Registry: [oreondev/extended-support-guard/aws](https://search.opentofu.org/module/oreondev/extended-support-guard/aws)
+
 ## Usage
 
 ```hcl
@@ -76,4 +81,4 @@ Most of the AWS estates we review have at least one database or cluster quietly 
 
 ## Licence
 
-Apache 2.0. Built by [Oreon IT](https://www.oreonit.com).
+MIT. See [LICENSE](LICENSE). Built by [Oreon IT](https://www.oreonit.com).
